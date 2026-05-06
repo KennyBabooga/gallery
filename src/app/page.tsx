@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+export default function HomePage() {
 const mockUrls = [
   "https://88ly40ztei.ufs.sh/f/dB3ewDzqXlgTjPSVB5C99i7PhTqyjSX3QN8tKwv1kr2fJbUB",
   "https://88ly40ztei.ufs.sh/f/dB3ewDzqXlgTsYWHKB8Nv2myjifSbJw0CuQYRr9I5otLHZAW",
@@ -9,7 +10,7 @@ const mockImages = mockUrls.map((url, index) =>({
   id: index+1,
   url,
 }));
-export default function HomePage() {
+
   return (
     <main className="">
       <div className = "flex flex-wrap gap-4">

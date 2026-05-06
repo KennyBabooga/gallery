@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export default function HomePage() {
+export default async function HomePage() {
   //If you made an upload thing, replace these with your URLS
   const mockUrls = [
     "https://2zt2crxh8e.ufs.sh/f/jSHvREkzR0uOVLePEMzTlaQVUzAncfFbqmyRKOJt6GHv8E1P",
@@ -11,6 +11,9 @@ export default function HomePage() {
     id:index+1,
     url,
   }));
+
+  const posts = await db.query.posts.findMany();
+  console 
 
   return (
      <main className="">
